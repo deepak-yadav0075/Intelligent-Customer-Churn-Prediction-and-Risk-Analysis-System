@@ -197,11 +197,11 @@ The application loads this saved pipeline to make predictions without retraining
 
 ## Author
 
-**Vicky Yadav**
+** Deepak Yadav**
 
 Computer Engineering Student | Machine Learning & AI Enthusiast
 
-GitHub: [@vickycodeswith](https://github.com/vickycodeswith)
+GitHub: @deepakyadav0075
 
 ---
 
