@@ -196,8 +196,7 @@ The application loads this saved pipeline to make predictions without retraining
 - Predictions support business decisions but should not be treated as guaranteed outcomes.
 
 ## Author
-
-** Deepak Yadav**
+  Deepak Yadav
 
 Computer Engineering Student | Machine Learning & AI Enthusiast
 
